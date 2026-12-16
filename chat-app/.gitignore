@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+dist/
+**/dist/
+server/chat-data.json
+**/chat-data.json
+.DS_Store
